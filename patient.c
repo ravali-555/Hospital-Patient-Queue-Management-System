@@ -1,5 +1,4 @@
 #include<stdio.h>
-#include<stdlib.h>
 struct patient{
     int pid;
     char name[50];
